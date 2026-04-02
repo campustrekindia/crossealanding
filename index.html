@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crossea Abroad Education — Double Masters in the USA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --or:#ea580c;--ord:#c2470a;--orp:#fff7ed;--orm:#fed7aa;
+  --sl:#1e293b;--slm:#475569;--sll:#94a3b8;
+  --cream:#fffbf5;--gold:#f59e0b;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--sl);overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:13px 52px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(234,88,12,.1);
+  box-shadow:0 2px 18px rgba(0,0,0,.06);
+}
+nav img{height:48px;display:block}
+.nav-r{display:flex;align-items:center;gap:18px}
+.nav-ph{font-size:14px;font-weight:600;color:var(--slm);text-decoration:none;display:flex;align-items:center;gap:7px}
+.nav-ph i{color:var(--or)}
+.nav-cta{
+  display:flex;align-items:center;gap:8px;
+  padding:11px 26px;border-radius:50px;
+  background:linear-gradient(135deg,var(--or),var(--ord));
+  color:#fff;text-decoration:none;font-weight:700;font-size:14px;
+  box-shadow:0 8px 24px rgba(234,88,12,.32);
+  transition:transform .25s,box-shadow .25s;white-space:nowrap
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(234,88,12,.44)}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;padding:130px 64px 90px;gap:56px;
+  position:relative;overflow:hidden
+}
+.hero::before{
+  content:'';position:absolute;top:0;right:0;
+  width:52%;height:100%;
+  background:linear-gradient(145deg,#fff7ed 0%,#ffedd5 55%,#fed7aa 100%);
+  clip-path:polygon(14% 0%,100% 0%,100% 100%,0% 100%);z-index:0
+}
+.hero::after{
+  content:'';position:absolute;bottom:-100px;left:28%;
+  width:260px;height:260px;border-radius:50%;
+  border:55px solid rgba(234,88,12,.05);z-index:0
+}
+.h-left,.h-right{position:relative;z-index:2}
+
+.h-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 18px;border-radius:50px;
+  background:rgba(234,88,12,.09);border:1px solid rgba(234,88,12,.22);
+  font-size:12px;font-weight:700;color:var(--or);
+  text-transform:uppercase;letter-spacing:.5px;margin-bottom:22px
+}
+.ldot{
+  width:8px;height:8px;border-radius:50%;background:var(--or);
+  display:inline-block;animation:ldotPulse 2s infinite
+}
+@keyframes ldotPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(34px,4vw,58px);font-weight:800;
+  line-height:1.12;color:var(--sl);margin-bottom:18px
+}
+.h1-accent{color:var(--or);position:relative;display:inline-block}
+.h1-accent::after{
+  content:'';position:absolute;left:0;right:0;bottom:4px;height:5px;
+  background:linear-gradient(90deg,var(--or),var(--gold));
+  border-radius:3px;opacity:.4
+}
+.h1-soft{font-style:italic;color:var(--slm)}
+
+.hero-desc{font-size:15px;line-height:1.85;color:var(--slm);max-width:480px;margin-bottom:34px}
+
+.ha{display:flex;gap:14px;flex-wrap:wrap}
+.btn-p{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 34px;border-radius:50px;border:none;
+  background:linear-gradient(135deg,var(--or),var(--ord));
+  color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 12px 32px rgba(234,88,12,.38);
+  transition:transform .25s,box-shadow .25s
+}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(234,88,12,.46)}
+.btn-s{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;border-radius:50px;
+  border:2px solid rgba(234,88,12,.3);
+  color:var(--or);background:transparent;
+  font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;
+  cursor:pointer;text-decoration:none;transition:all .25s
+}
+.btn-s:hover{background:rgba(234,88,12,.06);border-color:var(--or)}
+
+.h-visual{display:flex;align-items:center;justify-content:center}
+.imgw{
+  width:420px;height:500px;border-radius:36px;overflow:hidden;
+  border:7px solid #fff;box-shadow:0 30px 80px rgba(234,88,12,.22);
+  animation:breathe 7s ease-in-out infinite;position:relative
+}
+.imgw img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+
+.fc{
+  position:absolute;background:#fff;border-radius:18px;
+  padding:13px 18px;box-shadow:0 16px 44px rgba(0,0,0,.14);
+  display:flex;align-items:center;gap:12px;
+  animation:floatc 6s ease-in-out infinite
+}
+@keyframes floatc{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.fc .fi{width:42px;height:42px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px}
+.fc .ft{font-size:10px;color:var(--sll);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+.fc .fv{font-size:14px;font-weight:700;color:var(--sl)}
+.fc1{top:28px;left:-38px;animation-delay:0s}
+.fc2{bottom:90px;left:-44px;animation-delay:1.6s}
+.fc3{top:50px;right:-36px;animation-delay:.8s}
+.fc4{bottom:44px;right:-28px;animation-delay:2.3s}
+
+/* ── TRUST ── */
+.trust{
+  background:var(--sl);display:flex;align-items:center;
+  justify-content:center;padding:28px 52px;gap:48px;flex-wrap:wrap
+}
+.ti{text-align:center}
+.tn{font-family:'Playfair Display',serif;font-size:34px;font-weight:800;color:var(--or);line-height:1}
+.tl{font-size:11px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:1px;margin-top:5px}
+.td{width:1px;height:52px;background:rgba(255,255,255,.1)}
+
+/* ── SHARED ── */
+.stag{font-size:12px;font-weight:700;color:var(--or);text-transform:uppercase;letter-spacing:2px;margin-bottom:10px}
+.stitle{font-family:'Playfair Display',serif;font-size:clamp(26px,3vw,42px);font-weight:800;color:var(--sl);line-height:1.2;margin-bottom:14px}
+.ssub{font-size:15px;color:var(--slm);line-height:1.75;max-width:520px}
+.sec{padding:88px 64px}
+.sec.cr{background:var(--cream)}
+.sec.wh{background:#fff}
+.con{max-width:1160px;margin:0 auto}
+
+/* ── WHY ── */
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:60px;align-items:start}
+.wcards{display:flex;flex-direction:column;gap:18px}
+.wcard{
+  display:flex;gap:18px;align-items:flex-start;
+  padding:22px 26px;border-radius:20px;
+  border:1.5px solid #f1f5f9;transition:all .3s;cursor:default
+}
+.wcard:hover{border-color:var(--orm);box-shadow:0 10px 36px rgba(234,88,12,.09);transform:translateX(5px)}
+.wi{width:50px;height:50px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px}
+.wcard h3{font-size:15px;font-weight:700;color:var(--sl);margin-bottom:5px}
+.wcard p{font-size:13px;color:var(--slm);line-height:1.7}
+.wphoto{border-radius:28px;overflow:hidden;box-shadow:0 24px 64px rgba(234,88,12,.16);position:relative;height:530px}
+.wphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.wov{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(30,41,59,.95),transparent);padding:40px 32px 32px;color:#fff}
+.wov h4{font-size:19px;font-weight:700;margin-bottom:7px}
+.wov p{font-size:13px;color:#cbd5e1;line-height:1.65}
+
+/* ── STEPS ── */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px;position:relative}
+.sgrid::before{
+  content:'';position:absolute;top:28px;
+  left:calc(12.5% + 20px);right:calc(12.5% + 20px);
+  height:2px;background:linear-gradient(90deg,var(--orm),var(--or),var(--orm));z-index:0
+}
+.step{text-align:center;position:relative;z-index:1;padding:0 10px}
+.snum{
+  width:58px;height:58px;border-radius:50%;
+  background:#fff;border:3px solid var(--or);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;font-weight:800;color:var(--or);
+  margin:0 auto 18px;box-shadow:0 8px 24px rgba(234,88,12,.22)
+}
+.step h3{font-size:14px;font-weight:700;color:var(--sl);margin-bottom:7px}
+.step p{font-size:13px;color:var(--slm);line-height:1.65}
+
+/* ── FORM SECTION ── */
+.fsec{padding:96px 64px;background:#fff;position:relative;overflow:hidden}
+.fsec::before{
+  content:'';position:absolute;top:-100px;right:-100px;
+  width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(234,88,12,.055),transparent 70%);pointer-events:none
+}
+.fsec::after{
+  content:'';position:absolute;bottom:-80px;left:-80px;
+  width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.055),transparent 70%);pointer-events:none
+}
+.fwrap{max-width:900px;margin:0 auto;position:relative;z-index:2}
+.fhdr{text-align:center;margin-bottom:50px}
+
+.fcard{border-radius:32px;overflow:hidden;border:1.5px solid #f1f5f9;box-shadow:0 24px 80px rgba(0,0,0,.09)}
+
+.fbanner{
+  background:linear-gradient(130deg,#ea580c 0%,#c2470a 48%,#9a3412 100%);
+  padding:36px 48px;display:flex;align-items:center;gap:24px;
+  position:relative;overflow:hidden
+}
+.fbanner::before{content:'';position:absolute;top:-50px;right:-50px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
+.fbanner::after{content:'';position:absolute;bottom:-40px;left:36%;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.05);pointer-events:none}
+.bicon{width:58px;height:58px;border-radius:16px;flex-shrink:0;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;position:relative;z-index:1}
+.btext{position:relative;z-index:1}
+.btext h3{font-size:21px;font-weight:700;color:#fff}
+.btext p{font-size:13px;color:rgba(255,255,255,.72);margin-top:4px}
+
+.fbody{padding:44px 48px}
+
+/* Progress */
+.prog{margin-bottom:36px}
+.psteps{display:flex;align-items:center;justify-content:center;gap:0;margin-bottom:8px}
+.pdot{
+  width:32px;height:32px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;
+  border:2px solid #e2e8f0;color:var(--sll);background:#fff;
+  transition:all .3s;flex-shrink:0
+}
+.pdot.active{border-color:var(--or);color:var(--or);background:var(--orp)}
+.pdot.done{border-color:var(--or);color:#fff;background:var(--or)}
+.pline{width:64px;height:2px;background:#e2e8f0;transition:background .3s}
+.pline.done{background:var(--or)}
+.plbls{display:flex;justify-content:space-around;padding:0 4px}
+.plbl{font-size:10px;font-weight:600;color:var(--sll);text-align:center;transition:color .3s}
+.plbl.active{color:var(--or)}
+
+/* Panels */
+.panel{display:none}
+.panel.active{display:block;animation:panIn .4s ease}
+@keyframes panIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+/* Field rows */
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.fr.t{grid-template-columns:1fr 1fr 1fr}
+.fr.s{grid-template-columns:1fr}
+
+/* Field group */
+.fg{display:flex;flex-direction:column;gap:7px}
+.fg label{font-size:11.5px;font-weight:700;color:var(--sl);text-transform:uppercase;letter-spacing:.5px;display:flex;align-items:center;gap:6px}
+.fg label i{color:var(--or);font-size:11px}
+.fg input,.fg select,.fg textarea{
+  width:100%;padding:13px 16px;
+  border:2px solid #e2e8f0;border-radius:13px;
+  font-family:'Poppins',sans-serif;font-size:14px;color:var(--sl);
+  background:#fafafa;outline:none;appearance:none;
+  transition:border-color .22s,box-shadow .22s,background .22s
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--or);background:#fff;
+  box-shadow:0 0 0 4px rgba(234,88,12,.09)
+}
+.fg input::placeholder,.fg textarea::placeholder{color:#94a3b8}
+.fg select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%23ea580c' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:20px;
+  padding-right:44px;cursor:pointer
+}
+.fg textarea{resize:vertical;min-height:100px}
+.ferr{border-color:#ef4444 !important;box-shadow:0 0 0 4px rgba(239,68,68,.12) !important}
+
+/* Divider */
+.fdiv{display:flex;align-items:center;gap:14px;margin:26px 0 20px}
+.fdiv::before,.fdiv::after{content:'';flex:1;height:1px;background:#e2e8f0}
+.fdiv span{font-size:10px;font-weight:700;color:var(--sll);text-transform:uppercase;letter-spacing:1.5px;white-space:nowrap}
+
+/* Budget */
+.bh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px}
+.bval{font-family:'Playfair Display',serif;font-size:26px;font-weight:800;color:var(--or)}
+.bhint{font-size:11px;color:var(--sll);font-weight:600}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;
+  width:100%;height:6px;border-radius:6px;cursor:pointer;
+  background:linear-gradient(to right,var(--or) 0%,var(--or) var(--pct,30%),#e2e8f0 var(--pct,30%));
+  border:none;padding:0;outline:none
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:26px;height:26px;border-radius:50%;
+  background:#fff;border:3px solid var(--or);
+  box-shadow:0 4px 14px rgba(234,88,12,.32);cursor:pointer;transition:transform .2s
+}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.2)}
+.bticks{display:flex;justify-content:space-between;margin-top:8px;font-size:10.5px;color:var(--sll);font-weight:600}
+
+/* Radio pills */
+.rg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rp{
+  display:flex;align-items:center;gap:10px;
+  padding:12px 14px;border:2px solid #e2e8f0;border-radius:13px;
+  cursor:pointer;font-size:13px;font-weight:500;color:var(--sl);
+  transition:all .22s;user-select:none
+}
+.rp:hover{border-color:var(--orm);background:var(--orp)}
+.rp.sel{border-color:var(--or);background:var(--orp);color:var(--or)}
+.rp input[type=radio]{accent-color:var(--or);width:15px;height:15px;flex-shrink:0}
+
+/* Checkbox pills */
+.cps{display:flex;flex-direction:column;gap:9px}
+.cp{
+  display:flex;align-items:center;gap:12px;
+  padding:12px 16px;border:2px solid #e2e8f0;border-radius:13px;
+  cursor:pointer;font-size:13px;font-weight:500;color:var(--sl);
+  transition:all .22s;user-select:none
+}
+.cp:hover{border-color:var(--orm);background:var(--orp)}
+.cp.on{border-color:var(--or);background:var(--orp);color:var(--or)}
+.cp input[type=checkbox]{display:none}
+.cbox{
+  width:20px;height:20px;border-radius:6px;flex-shrink:0;
+  border:2px solid #cbd5e1;background:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:#fff;transition:all .2s
+}
+.cp.on .cbox{background:var(--or);border-color:var(--or)}
+
+/* Nav buttons */
+.fnav{display:flex;justify-content:space-between;align-items:center;margin-top:30px}
+.btn-back{
+  display:flex;align-items:center;gap:8px;
+  padding:12px 26px;border-radius:50px;
+  border:2px solid #e2e8f0;color:var(--slm);
+  font-family:'Poppins',sans-serif;font-weight:600;font-size:14px;
+  background:transparent;cursor:pointer;transition:all .22s
+}
+.btn-back:hover{border-color:var(--sll)}
+.btn-next{
+  display:flex;align-items:center;gap:10px;
+  padding:14px 34px;border-radius:50px;border:none;
+  background:linear-gradient(135deg,var(--or),var(--ord));
+  color:#fff;font-family:'Poppins',sans-serif;
+  font-weight:700;font-size:15px;cursor:pointer;
+  box-shadow:0 10px 28px rgba(234,88,12,.34);
+  transition:transform .25s,box-shadow .25s
+}
+.btn-next:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(234,88,12,.44)}
+.btn-sub{
+  width:100%;padding:18px;border-radius:16px;border:none;
+  background:linear-gradient(135deg,var(--or),var(--ord));
+  color:#fff;font-family:'Poppins',sans-serif;
+  font-weight:700;font-size:16px;cursor:pointer;
+  box-shadow:0 12px 34px rgba(234,88,12,.36);
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  transition:transform .25s,box-shadow .25s;margin-top:32px
+}
+.btn-sub:hover{transform:translateY(-3px);box-shadow:0 20px 48px rgba(234,88,12,.46)}
+.btn-sub:disabled{opacity:.7;cursor:not-allowed;transform:none}
+.fnote{
+  text-align:center;margin-top:14px;font-size:12px;color:var(--sll);
+  display:flex;align-items:center;justify-content:center;gap:6px
+}
+
+/* ── SUCCESS ── */
+.succ{display:none;text-align:center;padding:64px 48px}
+.sring{
+  width:100px;height:100px;border-radius:50%;
+  background:linear-gradient(135deg,#22c55e,#16a34a);
+  display:flex;align-items:center;justify-content:center;
+  font-size:46px;color:#fff;margin:0 auto 28px;
+  box-shadow:0 16px 48px rgba(34,197,94,.36);
+  animation:popRing .6s cubic-bezier(.175,.885,.32,1.275)
+}
+@keyframes popRing{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+.succ h3{font-family:'Playfair Display',serif;font-size:30px;font-weight:800;color:var(--sl);margin-bottom:12px}
+.succ p{font-size:15px;color:var(--slm);line-height:1.75;max-width:420px;margin:0 auto}
+.sbox{
+  margin:28px auto 0;padding:22px 28px;
+  background:var(--orp);border-radius:18px;border:1px solid var(--orm);max-width:340px
+}
+.sbox .slbl{font-size:11px;font-weight:700;color:var(--or);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.sbox .snum2{font-family:'Playfair Display',serif;font-size:24px;font-weight:800;color:var(--sl)}
+.scta{
+  display:inline-flex;align-items:center;gap:8px;margin-top:22px;
+  padding:14px 32px;border-radius:50px;
+  background:var(--orp);border:1.5px solid var(--orm);
+  color:var(--or);font-weight:700;font-size:15px;
+  text-decoration:none;transition:all .25s
+}
+.scta:hover{background:var(--or);color:#fff}
+
+/* ── TESTIMONIALS ── */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+.tc{
+  background:#fff;border-radius:24px;padding:30px;
+  border:1.5px solid #f1f5f9;box-shadow:0 6px 28px rgba(0,0,0,.05);transition:all .3s
+}
+.tc:hover{transform:translateY(-6px);box-shadow:0 20px 52px rgba(234,88,12,.11)}
+.stars{color:#f59e0b;font-size:13px;margin-bottom:14px}
+.tc p{font-size:13px;color:var(--slm);line-height:1.8;font-style:italic;margin-bottom:22px}
+.ta{display:flex;align-items:center;gap:12px}
+.tav{width:42px;height:42px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.tn2{font-size:14px;font-weight:700;color:var(--sl)}
+.tuni{font-size:11px;color:var(--sll)}
+
+/* ── FOOTER ── */
+footer{background:var(--sl);padding:48px 64px;text-align:center}
+footer img{height:44px;margin-bottom:16px;opacity:.4;filter:brightness(0) invert(1)}
+footer p{color:#64748b;font-size:13px;line-height:1.7}
+footer strong{color:var(--or)}
+footer a{color:#64748b;text-decoration:none}
+footer a:hover{color:var(--or)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  nav{padding:12px 20px}
+  .nav-ph{display:none}
+  .hero{grid-template-columns:1fr;padding:110px 20px 60px;gap:36px}
+  .hero::before,.hero::after{display:none}
+  .imgw{width:100%;max-width:360px;height:340px;margin:0 auto}
+  .fc{display:none}
+  .trust{padding:22px;gap:28px}
+  .td{display:none}
+  .sec{padding:60px 24px}
+  .fsec{padding:60px 24px}
+  footer{padding:40px 24px}
+  .wgrid{grid-template-columns:1fr}
+  .wphoto{height:300px}
+  .sgrid{grid-template-columns:1fr 1fr}
+  .sgrid::before{display:none}
+  .tgrid{grid-template-columns:1fr}
+  .fr,.fr.t{grid-template-columns:1fr}
+  .fbody{padding:28px 20px}
+  .fbanner{padding:28px 20px}
+  .rg{grid-template-columns:1fr}
+  .pline{width:36px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <img src="https://i.ibb.co/twdmZMTM/Untitled-design-4.png" alt="Crossea Abroad Education">
+  <div class="nav-r">
+    <a href="tel:+919550194749" class="nav-ph"><i class="fa-solid fa-phone"></i>+91 95501 94749</a>
+    <a href="#enquiry" class="nav-cta"><i class="fa-solid fa-calendar-check"></i>Apply Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="h-left">
+    <div class="h-badge"><span class="ldot"></span>#1 Abroad Education Counselors — Hyderabad</div>
+    <h1>
+      Pursuing a<br>
+      <span class="h1-accent">Double Masters</span><br>
+      <span class="h1-soft">in the USA?</span>
+    </h1>
+    <p class="hero-desc">
+      Already in the US completing your first Master's and thinking about a second degree? Crossea specialises in second-degree pathways — OPT extension, I-20 transfer, university shortlisting, and enrollment. Completely free.
+    </p>
+    <div class="ha">
+      <a href="#enquiry" class="btn-p"><i class="fa-solid fa-paper-plane"></i>Start Free Assessment</a>
+      <a href="tel:+919550194749" class="btn-s"><i class="fa-solid fa-phone"></i>Call Us Now</a>
+    </div>
+  </div>
+
+  <div class="h-right">
+    <div class="h-visual">
+      <div class="imgw">
+        <img src="https://i.ibb.co/vCDSdWbd/image.png" alt="Student pursuing double masters USA">
+      </div>
+      <div class="fc fc1">
+        <div class="fi" style="background:#dcfce7;color:#16a34a"><i class="fa-solid fa-check"></i></div>
+        <div><div class="ft">Visa Success</div><div class="fv">98% Rate</div></div>
+      </div>
+      <div class="fc fc2">
+        <div class="fi" style="background:#ede9fe;color:#7c3aed"><i class="fa-solid fa-headset"></i></div>
+        <div><div class="ft">24/7 Support</div><div class="fv">Always Here</div></div>
+      </div>
+      <div class="fc fc3">
+        <div class="fi" style="background:#fff7ed;color:#ea580c"><i class="fa-solid fa-building-columns"></i></div>
+        <div><div class="ft">University Partners</div><div class="fv">500+ Tied Up</div></div>
+      </div>
+      <div class="fc fc4">
+        <div class="fi" style="background:#eff6ff;color:#2563eb"><i class="fa-solid fa-users"></i></div>
+        <div><div class="ft">Happy Students</div><div class="fv">10k+ Placed</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust">
+  <div class="ti"><div class="tn">10+</div><div class="tl">Years Experience</div></div>
+  <div class="td"></div>
+  <div class="ti"><div class="tn">10k+</div><div class="tl">Students Placed</div></div>
+  <div class="td"></div>
+  <div class="ti"><div class="tn">500+</div><div class="tl">Partner Universities</div></div>
+  <div class="td"></div>
+  <div class="ti"><div class="tn">98%</div><div class="tl">Visa Success Rate</div></div>
+  <div class="td"></div>
+  <div class="ti"><div class="tn">Free</div><div class="tl">Full Processing</div></div>
+</div>
+
+<!-- WHY CROSSEA -->
+<section class="sec wh">
+  <div class="con">
+    <div class="wgrid">
+      <div>
+        <div class="stag">Why Choose Crossea?</div>
+        <h2 class="stitle">In a Sea of Consultancies,<br>We Actually Deliver</h2>
+        <p class="ssub">Thousands of Telugu students trust us for double master's transitions — because we know the OPT timelines, STEM extensions, I-20 transfers, and dual-degree pathways inside out.</p>
+        <div class="wcards" style="margin-top:36px">
+          <div class="wcard">
+            <div class="wi" style="background:#fff7ed;color:#ea580c"><i class="fa-solid fa-user-graduate"></i></div>
+            <div>
+              <h3>Double Masters Expertise</h3>
+              <p>We specialise in second-degree pathways — from STEM OPT extensions to direct transfers. We know exactly what admissions teams look for.</p>
+            </div>
+          </div>
+          <div class="wcard">
+            <div class="wi" style="background:#eff6ff;color:#2563eb"><i class="fa-solid fa-passport"></i></div>
+            <div>
+              <h3>F-1 Status & OPT / CPT Planning</h3>
+              <p>Expert guidance on maintaining legal status, OPT timelines, STEM OPT eligibility, and I-20 transfers between universities.</p>
+            </div>
+          </div>
+          <div class="wcard">
+            <div class="wi" style="background:#f0fdf4;color:#16a34a"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <div>
+              <h3>GRA / GTA & Scholarship Support</h3>
+              <p>We actively source funded research / teaching assistantships and merit scholarships specific to your second field of study.</p>
+            </div>
+          </div>
+          <div class="wcard">
+            <div class="wi" style="background:#fdf4ff;color:#9333ea"><i class="fa-solid fa-clock-rotate-left"></i></div>
+            <div>
+              <h3>100% Free — Start to Finish</h3>
+              <p>Counseling, applications, and post-enrollment support — completely free. Our revenue comes from university partnerships, never from you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wphoto">
+        <img src="https://i.ibb.co/DfYHDsXQ/image.png" alt="Crossea counseling team">
+        <div class="wov">
+          <h4>🏆 Hyderabad's Most Trusted</h4>
+          <p>A decade of helping Telugu students smoothly transition into top US universities for second master's and specialised programs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec cr">
+  <div class="con">
+    <div style="text-align:center">
+      <div class="stag">How It Works</div>
+      <h2 class="stitle">From Your 1st Masters to Your 2nd<br>— In 4 Simple Steps</h2>
+    </div>
+    <div class="sgrid">
+      <div class="step">
+        <div class="snum">1</div>
+        <h3>Fill the Form</h3>
+        <p>Share your visa status, 1st degree details, goals, and budget in under 4 minutes.</p>
+      </div>
+      <div class="step">
+        <div class="snum">2</div>
+        <h3>Expert Profile Review</h3>
+        <p>A senior counselor calls you within 24 hours after reviewing your profile.</p>
+      </div>
+      <div class="step">
+        <div class="snum">3</div>
+        <h3>Shortlisting & SOP Help</h3>
+        <p>We shortlist best-fit universities and guide your SOP, LOR, and applications.</p>
+      </div>
+      <div class="step">
+        <div class="snum">4</div>
+        <h3>Enroll — We Stay With You</h3>
+        <p>We assist with I-20 transfer, F-1 compliance, and full post-enrollment support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="fsec" id="enquiry">
+  <div class="fwrap">
+    <div class="fhdr">
+      <div class="stag" style="text-align:center">Free Counseling — No Obligation</div>
+      <h2 class="stitle" style="text-align:center">Tell Us About Your Journey</h2>
+      <p style="text-align:center;color:var(--slm);font-size:15px;margin-top:8px;max-width:540px;margin-left:auto;margin-right:auto">
+        Our counselors use this to prepare a personalised second-degree roadmap before they call you.
+      </p>
+    </div>
+
+    <div class="fcard">
+      <div class="fbanner">
+        <div class="bicon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="btext">
+          <h3>Double Masters Assessment Form</h3>
+          <p>3 short sections &nbsp;·&nbsp; Under 4 minutes &nbsp;·&nbsp; 100% free &nbsp;·&nbsp; No obligation</p>
+        </div>
+      </div>
+
+      <div class="fbody">
+        <!-- Progress bar -->
+        <div class="prog">
+          <div class="psteps">
+            <div class="pdot active" id="d1">1</div>
+            <div class="pline" id="l1"></div>
+            <div class="pdot" id="d2">2</div>
+            <div class="pline" id="l2"></div>
+            <div class="pdot" id="d3">3</div>
+          </div>
+          <div class="plbls">
+            <div class="plbl active" id="lb1">Personal Info</div>
+            <div class="plbl" id="lb2">Current Degree</div>
+            <div class="plbl" id="lb3">Goals &amp; Budget</div>
+          </div>
+        </div>
+
+        <form id="mForm" action="https://formspree.io/f/mvzvbozw" method="POST">
+
+          <!-- ══ PANEL 1 ══ -->
+          <div class="panel active" id="p1">
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-user"></i>Full Name *</label>
+                <input type="text" name="Full_Name" id="f_name" placeholder="e.g. Sai Kiran Reddy" required autocomplete="name">
+              </div>
+              <div class="fg">
+                <label><i class="fa-brands fa-whatsapp"></i>WhatsApp Number *</label>
+                <input type="tel" name="WhatsApp_Number" id="f_wa" placeholder="10-digit mobile number" required pattern="[0-9]{10,15}" title="Enter a valid 10–15 digit phone number">
+              </div>
+            </div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-envelope"></i>Email Address *</label>
+                <input type="email" name="Email" id="f_email" placeholder="yourname@email.com" required autocomplete="email">
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-location-dot"></i>Current City in USA *</label>
+                <input type="text" name="Current_City_USA" id="f_city" placeholder="e.g. Dallas TX  /  Columbus OH" required>
+              </div>
+            </div>
+            <div class="fr s">
+              <div class="fg">
+                <label><i class="fa-solid fa-university"></i>Current / Most Recent University in USA *</label>
+                <input type="text" name="Current_University" id="f_uni" placeholder="e.g. University of Texas at Arlington" required>
+              </div>
+            </div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-calendar"></i>Year You Arrived in USA</label>
+                <select name="Year_Arrived_USA">
+                  <option value="" disabled selected>Select year</option>
+                  <option>2025</option><option>2024</option><option>2023</option>
+                  <option>2022</option><option>2021</option><option>2020</option>
+                  <option>2019</option><option>Before 2019</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-id-card"></i>Current Visa / Status *</label>
+                <select name="Current_Visa_Status" required>
+                  <option value="" disabled selected>Select visa type</option>
+                  <option>F-1 Student Visa (Active, in program)</option>
+                  <option>F-1 — OPT Period</option>
+                  <option>F-1 — STEM OPT Extension</option>
+                  <option>F-1 — 60-Day Grace Period</option>
+                  <option>H-4 Dependent</option>
+                  <option>B1/B2 Tourist / Business</option>
+                  <option>H-1B Work Visa</option>
+                  <option>Other / Not Sure</option>
+                </select>
+              </div>
+            </div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-hourglass-half"></i>Visa / I-20 Expiry Date</label>
+                <input type="month" name="Visa_Expiry_Date" min="2025-01">
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-briefcase"></i>Currently Working / On OPT?</label>
+                <select name="Currently_Working">
+                  <option value="" disabled selected>Select option</option>
+                  <option>Yes — full-time on OPT</option>
+                  <option>Yes — part-time / campus job</option>
+                  <option>No — full-time student only</option>
+                  <option>OPT not started yet</option>
+                  <option>OPT expired / H-1B not picked</option>
+                </select>
+              </div>
+            </div>
+            <div class="fnav">
+              <span></span>
+              <button type="button" class="btn-next" onclick="goTo(2)">Next: Your Current Degree <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- ══ PANEL 2 ══ -->
+          <div class="panel" id="p2">
+            <div class="fdiv"><span>🎓 Your First Masters</span></div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-book-open"></i>First Masters Field / Degree *</label>
+                <select name="First_Masters_Field" required>
+                  <option value="" disabled selected>Select 1st MS field</option>
+                  <optgroup label="🖥️ Technology">
+                    <option>MS Computer Science</option>
+                    <option>MS Information Technology</option>
+                    <option>MS Data Science / Analytics</option>
+                    <option>MS Electrical Engineering</option>
+                    <option>MS Software Engineering</option>
+                    <option>MS Cybersecurity</option>
+                    <option>MS Artificial Intelligence / ML</option>
+                  </optgroup>
+                  <optgroup label="⚙️ Engineering">
+                    <option>MS Mechanical Engineering</option>
+                    <option>MS Civil Engineering</option>
+                    <option>MS Chemical Engineering</option>
+                    <option>MS Industrial Engineering</option>
+                    <option>MS Aerospace Engineering</option>
+                  </optgroup>
+                  <optgroup label="💼 Business">
+                    <option>MBA</option>
+                    <option>MS Finance / Accounting</option>
+                    <option>MS Supply Chain / Logistics</option>
+                    <option>MS Marketing / Analytics</option>
+                    <option>MS Management Information Systems (MIS)</option>
+                  </optgroup>
+                  <optgroup label="🏥 Healthcare & Sciences">
+                    <option>MS Biotechnology / Life Sciences</option>
+                    <option>MS Pharmaceutical Sciences</option>
+                    <option>MS Public Health (MPH)</option>
+                    <option>MS Biology / Chemistry</option>
+                  </optgroup>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-star-half-stroke"></i>Current / Final GPA</label>
+                <select name="First_Masters_GPA">
+                  <option value="" disabled selected>Select GPA range</option>
+                  <option>4.0 (Perfect)</option>
+                  <option>3.7 – 3.9</option>
+                  <option>3.5 – 3.69</option>
+                  <option>3.0 – 3.49</option>
+                  <option>Below 3.0</option>
+                  <option>Results pending</option>
+                </select>
+              </div>
+            </div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-flag-checkered"></i>Status of 1st Masters *</label>
+                <select name="First_Masters_Status" required>
+                  <option value="" disabled selected>Select status</option>
+                  <option>Currently enrolled — in progress</option>
+                  <option>Final semester — completing soon</option>
+                  <option>Completed — degree received</option>
+                  <option>Completed — degree pending (thesis / project)</option>
+                  <option>Dropped / Withdrew — planning to restart</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-calendar-check"></i>Expected Completion (1st MS)</label>
+                <input type="month" name="First_MS_Completion" min="2025-01">
+              </div>
+            </div>
+            <div class="fdiv"><span>📋 Test Scores &amp; Experience</span></div>
+            <div class="fr t">
+              <div class="fg">
+                <label><i class="fa-solid fa-pen-nib"></i>GRE Score (if any)</label>
+                <input type="text" name="GRE_Score" placeholder="e.g. 320  /  No GRE">
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-language"></i>IELTS / TOEFL Score</label>
+                <input type="text" name="English_Test_Score" placeholder="e.g. IELTS 7.5 / TOEFL 105">
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-briefcase"></i>Work Experience</label>
+                <select name="Work_Experience_Years">
+                  <option value="" disabled selected>Select</option>
+                  <option>No experience</option>
+                  <option>Less than 1 year</option>
+                  <option>1 – 2 years</option>
+                  <option>2 – 4 years</option>
+                  <option>4 – 6 years</option>
+                  <option>6+ years</option>
+                </select>
+              </div>
+            </div>
+            <div class="fr s">
+              <div class="fg">
+                <label><i class="fa-solid fa-flask"></i>Research / Publications / Projects (optional)</label>
+                <input type="text" name="Research_Experience" placeholder="e.g. IEEE paper, 2 conference presentations, thesis on ML">
+              </div>
+            </div>
+            <div class="fnav">
+              <button type="button" class="btn-back" onclick="goTo(1)"><i class="fa-solid fa-arrow-left"></i>Back</button>
+              <button type="button" class="btn-next" onclick="goTo(3)">Next: Your Goals <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- ══ PANEL 3 ══ -->
+          <div class="panel" id="p3">
+            <div class="fdiv"><span>🎯 Your Second Masters Goals</span></div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-graduation-cap"></i>2nd Masters — Field of Interest *</label>
+                <select name="Second_Masters_Field" required>
+                  <option value="" disabled selected>What do you want to study next?</option>
+                  <optgroup label="🖥️ Technology">
+                    <option>MS Computer Science</option>
+                    <option>MS Data Science / Analytics</option>
+                    <option>MS Artificial Intelligence / ML</option>
+                    <option>MS Cybersecurity</option>
+                    <option>MS Cloud Computing / DevOps</option>
+                    <option>MS Human-Computer Interaction (HCI)</option>
+                    <option>MS Robotics</option>
+                  </optgroup>
+                  <optgroup label="💼 Business">
+                    <option>MBA (General Management)</option>
+                    <option>MBA + MS (Dual Degree Program)</option>
+                    <option>MS Business Analytics</option>
+                    <option>MS Finance / Financial Engineering</option>
+                    <option>MS Project Management</option>
+                    <option>MS Supply Chain Management</option>
+                    <option>MS Marketing Analytics</option>
+                  </optgroup>
+                  <optgroup label="⚙️ Engineering">
+                    <option>MS Industrial Engineering</option>
+                    <option>MS Systems Engineering</option>
+                    <option>MS Manufacturing Engineering</option>
+                    <option>MS Environmental Engineering</option>
+                  </optgroup>
+                  <optgroup label="🏥 Healthcare & Sciences">
+                    <option>MS Healthcare Administration (MHA)</option>
+                    <option>MS Health Informatics</option>
+                    <option>MS Clinical Research</option>
+                    <option>MS Public Health (MPH)</option>
+                    <option>MS Pharmaceutical Sciences</option>
+                  </optgroup>
+                  <option>Not decided — need guidance</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-lightbulb"></i>Why a Second Masters? *</label>
+                <select name="Reason_For_Second_Masters" required>
+                  <option value="" disabled selected>Primary reason</option>
+                  <option>Career switch to a new domain</option>
+                  <option>Deeper specialisation in same field</option>
+                  <option>Better job prospects / higher salary</option>
+                  <option>Extend stay in USA (OPT / F-1)</option>
+                  <option>Become eligible for STEM OPT extension</option>
+                  <option>GRA / GTA funding opportunity</option>
+                  <option>Strengthen Green Card / PR pathway</option>
+                  <option>H-1B not selected — exploring options</option>
+                  <option>Passion — want to explore new field</option>
+                </select>
+              </div>
+            </div>
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-clock"></i>Target Start Intake</label>
+                <select name="Target_Enrollment_Intake">
+                  <option value="" disabled selected>Select intake</option>
+                  <option>Fall 2025 (Aug – Sep)</option>
+                  <option>Spring 2026 (Jan – Feb)</option>
+                  <option>Fall 2026 (Aug – Sep)</option>
+                  <option>Spring 2027 (Jan – Feb)</option>
+                  <option>Flexible — depends on counseling</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-map-location-dot"></i>Preferred US State / Region</label>
+                <select name="Preferred_US_State">
+                  <option value="" disabled selected>State preference (optional)</option>
+                  <option>Texas</option><option>California</option>
+                  <option>New York</option><option>Ohio</option>
+                  <option>Michigan</option><option>Illinois</option>
+                  <option>Georgia</option><option>Washington</option>
+                  <option>Florida</option><option>Pennsylvania</option>
+                  <option>North Carolina</option><option>Virginia</option>
+                  <option>No preference — suggest best</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fdiv"><span>💰 Financial Details</span></div>
+
+            <!-- Budget Slider -->
+            <div class="fg" style="margin-bottom:24px">
+              <label><i class="fa-solid fa-sack-dollar"></i>Annual Budget for 2nd Masters (USD)</label>
+              <div class="bh">
+                <div>
+                  <div class="bval" id="budDisp">$20,000</div>
+                  <div class="bhint">per year (tuition + living)</div>
+                </div>
+                <div class="bhint">Drag to adjust</div>
+              </div>
+              <input type="range" id="budSlider" name="Annual_Budget_USD" min="5000" max="80000" step="2500" value="20000" oninput="updateBud(this)">
+              <div class="bticks"><span>$5k</span><span>$20k</span><span>$40k</span><span>$60k</span><span>$80k+</span></div>
+            </div>
+
+            <div class="fr">
+              <div class="fg">
+                <label><i class="fa-solid fa-landmark"></i>Funding / Loan Situation?</label>
+                <div class="rg" id="fundG">
+                  <label class="rp" onclick="pickR(this,'fundG','Funding_Plan','Self-funded')">
+                    <input type="radio" name="Funding_Plan" value="Self-funded">Self-funded
+                  </label>
+                  <label class="rp" onclick="pickR(this,'fundG','Funding_Plan','Need Education Loan')">
+                    <input type="radio" name="Funding_Plan" value="Need Education Loan">Need Education Loan
+                  </label>
+                  <label class="rp" onclick="pickR(this,'fundG','Funding_Plan','Looking for GRA / GTA / Scholarship')">
+                    <input type="radio" name="Funding_Plan" value="Looking for GRA / GTA / Scholarship">Looking for GRA / GTA
+                  </label>
+                  <label class="rp" onclick="pickR(this,'fundG','Funding_Plan','Partial – Need Some Help')">
+                    <input type="radio" name="Funding_Plan" value="Partial – Need Some Help">Partial Funding Needed
+                  </label>
+                </div>
+              </div>
+              <div class="fg">
+                <label><i class="fa-solid fa-list-check"></i>Help Needed? <span style="color:var(--sll);font-weight:400;text-transform:none">(select all that apply)</span></label>
+                <div class="cps">
+                  <label class="cp" onclick="togCp(this)">
+                    <input type="checkbox" name="Help_Needed" value="University shortlisting & applications">
+                    <div class="cbox">✓</div>University shortlisting &amp; applications
+                  </label>
+                  <label class="cp" onclick="togCp(this)">
+                    <input type="checkbox" name="Help_Needed" value="SOP & LOR writing guidance">
+                    <div class="cbox">✓</div>SOP &amp; LOR writing guidance
+                  </label>
+                  <label class="cp" onclick="togCp(this)">
+                    <input type="checkbox" name="Help_Needed" value="I-20 transfer & F-1 compliance">
+                    <div class="cbox">✓</div>I-20 transfer &amp; F-1 compliance
+                  </label>
+                  <label class="cp" onclick="togCp(this)">
+                    <input type="checkbox" name="Help_Needed" value="OPT / STEM OPT planning">
+                    <div class="cbox">✓</div>OPT / STEM OPT planning
+                  </label>
+                  <label class="cp" onclick="togCp(this)">
+                    <input type="checkbox" name="Help_Needed" value="Scholarship & assistantship search">
+                    <div class="cbox">✓</div>Scholarship &amp; assistantship search
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="fdiv"><span>✍️ Your Situation</span></div>
+            <div class="fg">
+              <label><i class="fa-solid fa-message"></i>Describe your specific situation or question (optional)</label>
+              <textarea name="Additional_Notes" placeholder="e.g. I completed MS CS from UTA in Dec 2024. Currently on STEM OPT until Aug 2026. H-1B not selected this cycle. I want to pivot to MS Finance or MBA to extend my stay and switch sectors. Please suggest best universities and timeline."></textarea>
+            </div>
+
+            <button type="submit" class="btn-sub" id="subBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span id="subTxt">Submit — Get My Free Counseling Call</span>
+            </button>
+            <p class="fnote"><i class="fa-solid fa-shield-halved"></i>Your data is 100% confidential. We never share it with anyone.</p>
+            <div class="fnav" style="margin-top:16px;justify-content:flex-start">
+              <button type="button" class="btn-back" onclick="goTo(2)"><i class="fa-solid fa-arrow-left"></i>Back</button>
+            </div>
+          </div>
+
+        </form>
+
+        <!-- SUCCESS -->
+        <div class="succ" id="succDiv">
+          <div class="sring">✓</div>
+          <h3>Assessment Submitted!</h3>
+          <p>A senior Crossea counselor will review your profile and contact you within <strong>24 hours</strong> via WhatsApp or phone with your personalised Double Masters roadmap.</p>
+          <div class="sbox">
+            <div class="slbl">📞 Can't wait? Call us directly</div>
+            <div class="snum2">+91 95501 94749</div>
+          </div>
+          <a href="https://wa.me/919550194749?text=Hi%2C%20I%20just%20submitted%20my%20Double%20Masters%20assessment%20on%20crossea.in.%20Please%20guide%20me%20further." target="_blank" class="scta">
+            <i class="fa-brands fa-whatsapp"></i>Message Us on WhatsApp
+          </a>
+        </div>
+
+      </div><!-- /fbody -->
+    </div><!-- /fcard -->
+  </div><!-- /fwrap -->
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec cr">
+  <div class="con">
+    <div style="text-align:center">
+      <div class="stag">Student Stories</div>
+      <h2 class="stitle">They Did Their Double Masters.<br>With Crossea's Help.</h2>
+    </div>
+    <div class="tgrid">
+      <div class="tc">
+        <div class="stars">★★★★★</div>
+        <p>"I finished MS CS from UTA and was on STEM OPT. H-1B didn't get picked. Crossea helped me pivot to MS Business Analytics at UTD within 3 months — handled my I-20 transfer and the whole application!"</p>
+        <div class="ta">
+          <div class="tav" style="background:#fff7ed;color:#ea580c">S</div>
+          <div><div class="tn2">Sai Teja Vallabhaneni</div><div class="tuni">MS CS → MS Business Analytics, UTD 🇺🇸</div></div>
+        </div>
+      </div>
+      <div class="tc">
+        <div class="stars">★★★★★</div>
+        <p>"After my MS EE I wanted to pivot into finance. Crossea guided me to STEM-designated MS Finance programs that maintained my OPT status. Got a $12,000 scholarship on top of that!"</p>
+        <div class="ta">
+          <div class="tav" style="background:#eff6ff;color:#2563eb">P</div>
+          <div><div class="tn2">Preethi Nalamothu</div><div class="tuni">MS EE → MS Finance, Ohio State 🇺🇸</div></div>
+        </div>
+      </div>
+      <div class="tc">
+        <div class="stars">★★★★★</div>
+        <p>"OPT expiring and H-1B failed twice. Crossea found me an MS Data Science program with GRA funding. Genuinely didn't pay a single rupee for their service — it is truly 100% free!"</p>
+        <div class="ta">
+          <div class="tav" style="background:#f0fdf4;color:#16a34a">A</div>
+          <div><div class="tn2">Akhil Kondapally</div><div class="tuni">MBA → MS Data Science, ASU 🇺🇸</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img src="https://i.ibb.co/twdmZMTM/Untitled-design-4.png" alt="Crossea Abroad Education">
+  <p>Plot No:40C, Flat no:301, Addagutta Society, Pragathi Nagar, Kukatpally, Hyderabad, Telangana 500085</p>
+  <p style="margin-top:8px">
+    <a href="tel:+919550194749"><strong>+91 95501 94749</strong></a>
+    &nbsp;·&nbsp;
+    <a href="mailto:info@crossea.edu">info@crossea.edu</a>
+  </p>
+  <p style="margin-top:20px;font-size:12px">&copy; 2025 <strong>Crossea Abroad Education</strong>. All Rights Reserved.</p>
+</footer>
+
+<script>
+/* ── Budget Slider ── */
+function updateBud(el) {
+  const v = parseInt(el.value);
+  const pct = ((v - parseInt(el.min)) / (parseInt(el.max) - parseInt(el.min))) * 100;
+  el.style.setProperty('--pct', pct + '%');
+  document.getElementById('budDisp').textContent = v >= 80000 ? '$80,000+' : '$' + v.toLocaleString();
+}
+document.addEventListener('DOMContentLoaded', function() {
+  var s = document.getElementById('budSlider');
+  if (s) updateBud(s);
+});
+
+/* ── Radio Pills ── */
+function pickR(el, groupId, name, value) {
+  document.querySelectorAll('#' + groupId + ' .rp').forEach(function(r){ r.classList.remove('sel'); });
+  el.classList.add('sel');
+  var inp = el.querySelector('input[type="radio"]');
+  if (inp) inp.checked = true;
+}
+
+/* ── Checkbox Pills ── */
+function togCp(el) {
+  el.classList.toggle('on');
+  var cb = el.querySelector('input[type="checkbox"]');
+  if (cb) cb.checked = el.classList.contains('on');
+}
+
+/* ── Multi-step ── */
+var cur = 1;
+function goTo(target) {
+  // Validate required fields in current panel before going forward
+  if (target > cur) {
+    var panel = document.getElementById('p' + cur);
+    var fields = panel.querySelectorAll('[required]');
+    var ok = true;
+    fields.forEach(function(f) {
+      f.classList.remove('ferr');
+      if (!f.value || !f.value.trim()) {
+        ok = false;
+        f.classList.add('ferr');
+        f.addEventListener('input', function() { f.classList.remove('ferr'); }, { once: true });
+        f.addEventListener('change', function() { f.classList.remove('ferr'); }, { once: true });
+      }
+    });
+    if (!ok) {
+      var first = panel.querySelector('.ferr');
+      if (first) { first.focus(); first.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      return;
+    }
+  }
+
+  // Hide current panel
+  document.getElementById('p' + cur).classList.remove('active');
+
+  // Update dots and lines
+  for (var i = 1; i <= 3; i++) {
+    var dot = document.getElementById('d' + i);
+    var lbl = document.getElementById('lb' + i);
+    var line = document.getElementById('l' + i);
+    dot.classList.remove('active','done');
+    if (lbl) lbl.classList.remove('active');
+    if (i < target) { dot.classList.add('done'); if(lbl) lbl.classList.add('active'); }
+    else if (i === target) { dot.classList.add('active'); if(lbl) lbl.classList.add('active'); }
+    if (line) { line.classList.remove('done'); if (i < target) line.classList.add('done'); }
+  }
+
+  cur = target;
+  document.getElementById('p' + cur).classList.add('active');
+
+  // Scroll to form top
+  var el = document.getElementById('enquiry');
+  if (el) { window.scrollTo({ top: el.offsetTop - 90, behavior: 'smooth' }); }
+}
+
+/* ── Form Submit ── */
+document.getElementById('mForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  var btn = document.getElementById('subBtn');
+  var txt = document.getElementById('subTxt');
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i>&nbsp;&nbsp;Submitting...';
+
+  try {
+    var res = await fetch(this.action, {
+      method: 'POST',
+      body: new FormData(this),
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (res.ok) {
+      // Hide form elements, show success
+      document.querySelector('.prog').style.display = 'none';
+      document.getElementById('p1').style.display = 'none';
+      document.getElementById('p2').style.display = 'none';
+      document.getElementById('p3').style.display = 'none';
+      document.getElementById('succDiv').style.display = 'block';
+      var el = document.getElementById('enquiry');
+      if (el) window.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' });
+    } else {
+      var data = {};
+      try { data = await res.json(); } catch(x) {}
+      throw new Error((data.errors && data.errors[0] && data.errors[0].message) || 'Server error');
+    }
+  } catch (err) {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i>&nbsp;&nbsp;<span>Submit — Get My Free Counseling Call</span>';
+    alert('Submission failed. Please call us at +91 95501 94749 or try again.');
+    console.error(err);
+  }
+});
+
+/* ── Scroll reveal ── */
+var revEls = document.querySelectorAll('.wcard, .step, .tc');
+var obs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e, idx) {
+    if (e.isIntersecting) {
+      setTimeout(function() {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }, idx * 80);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(function(el) {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(22px)';
+  el.style.transition = 'opacity .55s ease, transform .55s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>
